@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.4.1] - 2026-12-29
+### Fixed
+- Calendar: CCB and Galliera circuits now sort screenings by start time (previously grouped by room/cinema, matching Cineteca and Pop Up which were already correct)
+
 ## [2.4.0] - 2026-09-16
 ### Added
 - Film detail (Cineteca di Bologna): trailer play button over the cover image, opens a borderless fullscreen overlay with inline YouTube playback (letterboxed responsively, adapts to device rotation via CSS, no page navigation away from the app)
